@@ -4,23 +4,23 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/actionlint.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v6.0.3'
     '.github/workflows/ci.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v6.0.3'
         - 'actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e'
     '.github/workflows/hadolint.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v6.0.3'
     '.github/workflows/merger.yml': []
     '.github/workflows/release.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v6.0.3'
         - 'peaceiris/workflows@v0.21.2'
     '.github/workflows/renovate.yml':
-        - 'actions/checkout@v6.0.2'
+        - 'actions/checkout@v6.0.3'
         - 'peaceiris/workflows@v0.21.2'
 dependencies:
-    'actions/checkout@v6.0.2':
-        ref: 'v6.0.2'
-        commit: 'sha1-de0fac2e4500dabe0009e67214ff5f5447ce83dd'
+    'actions/checkout@v6.0.3':
+        ref: 'v6.0.3'
+        commit: 'sha1-df4cb1c069e1874edd31b4311f1884172cec0e10'
         owner_id: 44036562
         repo_id: 197814629
     'actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e':
