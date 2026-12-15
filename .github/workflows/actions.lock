@@ -13,10 +13,10 @@ workflows:
     '.github/workflows/merger.yml': []
     '.github/workflows/release.yml':
         - 'actions/checkout@v6.0.2'
-        - 'peaceiris/workflows@v0.21.2'
+        - 'peaceiris/workflows@v0.21.6'
     '.github/workflows/renovate.yml':
         - 'actions/checkout@v6.0.2'
-        - 'peaceiris/workflows@v0.21.2'
+        - 'peaceiris/workflows@v0.21.6'
 dependencies:
     'actions/checkout@v6.0.2':
         ref: 'v6.0.2'
@@ -28,15 +28,10 @@ dependencies:
         commit: 'sha1-48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e'
         owner_id: 44036562
         repo_id: 189476904
-    'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020':
-        ref: 'v4.4.0'
-        commit: 'sha1-49933ea5288caeca8642d1e84afbd3f7d6820020'
-        owner_id: 44036562
-        repo_id: 189476904
-    'peaceiris/workflows@v0.21.2':
-        ref: 'v0.21.2'
-        commit: 'sha1-91104c705032960c41f32d318c7e4ad8a0a073cf'
+    'peaceiris/workflows@v0.21.6':
+        ref: 'v0.21.6'
+        commit: 'sha1-99f66a30a38f806fd0df9014275c7cef0b6d9ca5'
         owner_id: 30958501
         repo_id: 299030126
         uses:
-            - 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020'
+            - 'actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e'
