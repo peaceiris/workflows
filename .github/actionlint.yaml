@@ -1,0 +1,5 @@
+paths:
+  .github/workflows/ci.yml:
+    ignore:
+      # actionlint 1.7.12 predates GitHub's same-repository action syntax.
+      - '^specifying action "\$/setup-node" in invalid format because ref is missing\.'
